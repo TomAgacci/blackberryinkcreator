@@ -1,5 +1,7 @@
 # Zero Circle Math: Blackberry Modular Recipe System v4: Nonpurple Black Ink Research
 
+License Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
+
 **README v4 | Printable reference | Original scale: 1× | Metric and US customary units**
 
 ## Files and usage
