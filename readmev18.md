@@ -4,6 +4,10 @@
 
 License Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
+Here's a recommended pen for v18
+
+https://link.amazon/B0j4VHXQb
+
 ## Files
 - `calculatorv18charcoalblack.html`: offline JavaScript calculator with scaling, metric/US conversions, timers, CSV export, print view and measured darkness slope input.
 - `readmev18charcoalblack.md`: this printable reference.
