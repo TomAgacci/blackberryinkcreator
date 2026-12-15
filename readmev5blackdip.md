@@ -2,6 +2,10 @@
 
 License Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
+Here's a recommended pen for v6
+
+https://link.amazon/B0j4VHXQb
+
 **Purpose:** experimental dark blackberry drawing liquid, using only blackberry, salt and water. Heat/cooling and filtration are processes, not added ingredients. **Not a verified fountain-pen ink.**
 
 ## Fountain pen compatibility
