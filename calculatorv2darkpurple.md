@@ -2,7 +2,7 @@
 
 License Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
-Here's a recommended pen.
+Here's a recommended pen for v6
 
 https://link.amazon/B0j4VHXQb
 
