@@ -1,99 +1,93 @@
-# Zero Circle Math v18: Blackberry Charcoal Black Research
-
-**Printable README and module table.** All charcoal versions are *experimental dip-pen mixtures*, **not safe or verified for refillable fountain pens**. The v11–v18 concentrations below are a calculated extension of v10, not measured improvements.
+# Zero Circle Math v27: Blackberry Charcoal Black, Kitchen Process & Fountain-Pen Decision
 
 License Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
-Here's a recommended pen for v18
+Here's a recommended pen for v27
 
 https://link.amazon/B0j4VHXQb
 
-## Files
-- `calculatorv18charcoalblack.html`: offline JavaScript calculator with scaling, metric/US conversions, timers, CSV export, print view and measured darkness slope input.
-- `readmev18charcoalblack.md`: this printable reference.
+**Printable README and experimental protocol | v27 | metric and US customary | companion: `calculatorv27charcoalblack.html`**
 
-## v1–v18 charcoal series
-Every version has 15 g blackberry concentrate (75% of a 20 g mixture), no salt, and distilled water balancing the total.
+## Honest outcome
 
-| Version | Concentrate | Charcoal | Distilled water | Charcoal % | Concentration slope (percentage points/version) |
-|---|---:|---:|---:|---:|---:|
-| v1 | 15.0000 g | 2.0000 g | 3.0000 g | 10.0000% | baseline |
-| v2 | 15.0000 g | 1.5000 g | 3.5000 g | 7.5000% | -2.5000 |
-| v3 | 15.0000 g | 1.0000 g | 4.0000 g | 5.0000% | -2.5000 |
-| v4 | 15.0000 g | 0.5000 g | 4.5000 g | 2.5000% | -2.5000 |
-| v5 | 15.0000 g | 0.2500 g | 4.7500 g | 1.2500% | -1.2500 |
-| v6 | 15.0000 g | 0.1000 g | 4.9000 g | 0.5000% | -0.7500 |
-| v7 | 15.0000 g | 0.0750 g | 4.9250 g | 0.3750% | -0.1250 |
-| v8 | 15.0000 g | 0.0500 g | 4.9500 g | 0.2500% | -0.1250 |
-| v9 | 15.0000 g | 0.0250 g | 4.9750 g | 0.1250% | -0.1250 |
-| v10 | 15.0000 g | 0.0100 g | 4.9900 g | 0.0500% | -0.0750 |
-| v11 | 15.0000 g | 0.0080 g | 4.9920 g | 0.0400% | -0.0100 |
-| v12 | 15.0000 g | 0.0060 g | 4.9940 g | 0.0300% | -0.0100 |
-| v13 | 15.0000 g | 0.0040 g | 4.9960 g | 0.0200% | -0.0100 |
-| v14 | 15.0000 g | 0.0030 g | 4.9970 g | 0.0150% | -0.0050 |
-| v15 | 15.0000 g | 0.0020 g | 4.9980 g | 0.0100% | -0.0050 |
-| v16 | 15.0000 g | 0.0015 g | 4.9985 g | 0.0075% | -0.0025 |
-| v17 | 15.0000 g | 0.0010 g | 4.9990 g | 0.0050% | -0.0025 |
-| v18 | 15.0000 g | 0.0005 g | 4.9995 g | 0.0025% | -0.0025 |
+This is a **theoretical experimental blackberry-char drawing liquid**, not a proven refillable fountain-pen ink. Blackberry anthocyanins tend to dry purple/brown; char is an insoluble suspension. Coffee paper, ethanol and concentration arithmetic do not establish particle-size control, dissolved sugar removal, microbial stability, viscosity, corrosion resistance or safe fountain-pen flow. **Do not fill a refillable fountain pen with the homemade mixture.** For a reliable true black in the refillable pen, use compatible 
 
-### v18 final calculated test formula
-| Ingredient | Metric | US mass | Percentage |
+## Starting inventory (original recipe)
+
+| Material | Metric | US customary | Starting mass % (without fibers) |
 |---|---:|---:|---:|
-| Blackberry concentrate | 15.0000 g | 0.529109 oz | 75.0000% |
-| Blackberry char | 0.0005 g | 0.00001764 oz | 0.0025% |
-| Distilled water | 4.9995 g | 0.176352 oz | 24.9975% |
-| **Total** | **20.0000 g** | **0.705479 oz** | **100%** |
+| Blackberries | 200 g | 7.055 oz | 28.17% |
+| Clean water | 500 mL (~500 g) | 16.907 US fl oz | 70.42% |
+| Non-iodized salt | 10 g | 0.353 oz | 1.41% |
+| **Total (no fibers)** | **710 g approx.** | **25.045 oz mass approx.** | **100%** |
 
-**Measurement warning:** 0.0005 g = 0.5 mg, below the reliable resolution of ordinary kitchen scales. This is a mathematical trial, not a practical kitchen-scale instruction.
+Optional **20 g cleaned blackberry cane fibers** are a **separate nonfood branch**, not an ink ingredient. With fibers, 730 g total; berry 27.40%, water 68.49%, salt 1.37%, fibers 2.74%. Ethanol is **not** included in this original inventory; a separate optional comparison below uses 1 g ethanol.
 
-## Quantitative Zero Circle wave slopes
+## v25 target drawing test (20 g total; alternative to the earlier v10, not fountain-pen ink)
 
-- Charcoal concentration: `C(v) = 100 × charcoal_mass(v) / 20 g`.
-- Concentration gradient: `S_C(v) = C(v) − C(v−1)` in percentage points per version.
-- Measured darkness: `D(v) = 1 − I(v)/255` where `I` is the mean grayscale value of a dried test mark (0 = black, 255 = white).
-- Measured darkness slope: `S_D(v) = [D(v)−D(v−1)]/[C(v)−C(v−1)]` when denominator is nonzero.
-- Flow score and slope require separate measurements; charcoal concentration alone cannot predict clogging, darkness, or flow.
-- “Wave slope” here means a discrete formulation gradient, **not** a measured physical wave.
+| Ingredient | Metric | US mass | Mass % |
+|---|---:|---:|---:|
+| Filtered blackberry concentrate | 15.000 g | 0.5291 oz | 75.00% |
+| Completely cooled blackberry char | 0.010 g | 0.000353 oz | 0.05% |
+| Distilled water | 4.990 g | 0.1760 oz | 24.95% |
+| Salt | 0 g | 0 oz | 0% |
+| Ethanol | 0 g | 0 oz | 0% |
+| **Total** | **20.000 g** | **0.7055 oz** | **100%** |
 
-## Experimental instructions (dip pen only)
-1. Make a small batch of filtered blackberry concentrate using M0 or M1B. Keep cane fibers and salt out of the ink tests.
-2. Use previously prepared, fully cooled blackberry char. Avoid inhaling dust or generating smoke indoors.
-3. For a chosen version, weigh 15 g concentrate and the specified distilled water; the very small charcoal quantities in late versions require laboratory-grade weighing or a validated dilution method.
-4. Mix in a labeled container. Charcoal is suspended, not dissolved; a coffee filter cannot certify a fountain-pen-safe particle size.
-5. Make identical marks with a washable dip pen on the same paper. Record dried grayscale intensity, sedimentation and line quality.
-6. Enter actual grayscale values into the calculator to compute darkness and the measured darkness slope.
-7. Dispose of experimental fruit mixtures promptly; do not fill the refillable fountain pen.
+The 0.010 g char quantity requires a milligram-resolution balance. A typical kitchen scale is inadequate. The 15 g concentrate is **recovered output** from earlier extraction, not an assumed yield.
 
-## Original modules: printable reference
-Percentages use approximate mass accounting (1 mL water or extract ≈ 1 g); extracted-liquid composition is not known.
+## Complete kitchen sequence and timing
 
-| Module | Ingredients at 1× (metric) | Ingredient percentages | Temperature | Hold |
-|---|---|---|---|---|
-| M0 | Blackberries 100 g, Water 200 mL | Blackberries 33.33%, Water 66.67% | unspecified | 10 min |
-| M1A | Blackberries 25 g, Water 50 mL, Salt 1 g | Blackberries 32.89%, Water 65.79%, Salt 1.32% | 50°C / 122°F | 10 min |
-| M1B | Blackberries 25 g, Water 50 mL | Blackberries 33.33%, Water 66.67% | 10°C / 50°F | 15 min |
-| M2A | M0 extract 20 mL | M0 extract 100.00% | 60°C / 140°F | unspecified |
-| M2B | M0 extract 20 mL | M0 extract 100.00% | 10°C / 50°F | 15 min |
-| M2C | M1A extract 20 mL | M1A extract 100.00% | 45°C / 113°F | 10 min |
-| M2D | M1B extract 20 mL | M1B extract 100.00% | 5°C / 41°F | 15 min |
-| M3A | Extract 10 g | Extract 100.00% | 5°C / 41°F | 10 min |
-| M3B | Extract 10 g | Extract 100.00% | 25°C / 77°F | 10 min |
-| M3C | Extract 10 g, Added salt 0.05025 g | Extract 99.50%, Added salt 0.50% | 40°C / 104°F | 10 min |
-| M3D | Extract 10 g, Added salt 0.05025 g | Extract 99.50%, Added salt 0.50% | 60°C / 140°F | 10 min |
-| M3E | Extract 10 g, Added salt 0.101 g | Extract 99.00%, Added salt 1.00% | 5°C / 41°F | 15 min |
-| M3F | Extract 10 g, Added salt 0.101 g | Extract 99.00%, Added salt 1.00% | 25°C / 77°F | 15 min |
-| M3G | Extract 10 g, Added salt 0.2041 g | Extract 98.00%, Added salt 2.00% | 40°C / 104°F | 15 min |
-| M3H | Extract 10 g, Added salt 0.2041 g | Extract 98.00%, Added salt 2.00% | 60°C / 140°F | 15 min |
-| F1 | Cane fibers 10 g, Water 100 mL, Salt 1 g | Cane fibers 9.01%, Water 90.09%, Salt 0.90% | 50°C / 122°F | 20 min |
-| F2 | Cane fibers 10 g, Water 100 mL | Cane fibers 9.09%, Water 90.91% | 50°C / 122°F | 20 min |
-| F3 | Cane fibers 10 g, Water 100 mL | Cane fibers 9.09%, Water 90.91% | 10°C / 50°F | unspecified |
-| F4 | Cane fibers 10 g, Water 100 mL | Cane fibers 9.09%, Water 90.91% | 50°C / 122°F | unspecified |
-| INK-TEST | Blackberries 20 g, Distilled water 10 mL | Blackberries 66.67%, Distilled water 33.33% | 40°C / 104°F | 10 min |
-| BLEND | M2A 10 g, M2B 10 g, M2C 5 g, M2D 5 g, M3A 5 g, M3C 5 g, M3E 5 g, M3G 5 g | M2A 20.00%, M2B 20.00%, M2C 10.00%, M2D 10.00%, M3A 10.00%, M3C 10.00%, M3E 10.00%, M3G 10.00% | 40°C / 104°F | 20 min |
+**Parallel branches are alternatives or tests, not additive ingredient allocations.** Start a holding timer only when the target temperature has been measured. The fixed durations below are planning targets, not validated extraction conditions. Heating/evaporation time is not fixed.
 
-## Compatibility and safety
-- No v1–v18 charcoal mixture is validated for a refillable fountain pen. Fine char may aggregate or clog the feed; berry concentrate contains sugars, acids and microbial nutrients.
-- Ethanol does not reliably remove all sugars and must never be used near a stove flame or hot cast iron.
-- For true neutral black and reliable writing, use commercial fountain-pen-compatible black ink.
-- Timers are hold timers only, not temperature sensors or PELTII controls.
-- Coffee makers should carry clean water only; steep fruit separately.
+| Module | Process | Input | Target | Timed hold | Detailed instruction |
+|---|---|---|---|---:|---|
+| A | Prepare and crush | Blackberries 200 g; water 0 g; salt 0 g | Room temperature | 5 min | Crush ripe berries in a clean glass bowl. Reserve 20 g for separate char study. Use 180 g for extraction. |
+| B | Coffee-maker hot water | Distilled water 120 mL | Hot water; measure | 5 min | Run CLEAN WATER ONLY through drip maker; transfer hot water to a separate heatproof vessel. Never put fruit or salt in reservoir. |
+| C | Warm berry extraction | 180 g berries + 120 mL water | 40 C / 104 F | 15 min | Mix crushed fruit and water; hold at target temperature using a water bath. PELTII is optional only if properly isolated and rated. |
+| D | Coffee filter separation | Extract from C | Room temperature | 15 min | Filter through paper; weigh filtrate and residue. The output is variable and not assumed to be 300 g. |
+| E | Cold settling | Filtered extract from D | 10 C / 50 F | 20 min | Chill in sealed glass, using refrigerator or isolated PELTII cold plate; decant without disturbing sediment. |
+| F | Microwave concentration | Up to 50 g decanted extract | Maximum 60 C / 140 F | Until endpoint | In an open microwave-safe glass vessel, heat in short bursts, stir, and check with thermometer. Stop at a measured target mass of 30 g, if achievable. Timing depends on power and evaporation. |
+| G | Cast-iron char trial (separate) | Reserved berries 20 g | Low heat; no smoke target | Until endpoint | Optional outdoor/very well-ventilated separate nonfood skillet experiment only. Gently dry then darken residues; stop before sustained smoke or flame. Cool completely. Do not inhale dust or assume pure carbon black. Do not use this pan for food afterward without appropriate cleaning. |
+| H | Char separation | Cooled blackened residue | Room temperature | 10 min | Keep any char dry in a separate labeled container. Do not grind or load into a fountain pen. A coffee filter cannot validate particle size. |
+| I | Salt reference control | 10 g separate extract + 0.10 g salt | Room temperature | 5 min | Optional 0.99% added salt comparison, not part of final ink. Salt can worsen corrosion and deposition. |
+| J | Ethanol comparison (unheated) | 10 g separate extract + 1 g ethanol | Room temperature; no flames | 5 min | Optional nonfood color comparison only. Use ethanol in a separate capped sample away from stove, microwave, heat, sparks, and PELTII electronics. Do not heat or microwave ethanol. Not part of pen fill. |
+| K | Blackberry-char dip-pen v25 test | 15 g concentrate + 0.010 g char + 4.990 g water | Room temperature | 10 min | Combine in a labeled container only if the concentrate yield permits. Stir, then test with a washable dip pen. Char suspension is NOT a fountain-pen fill. |
+| L | Color swatch and settling | Paper marks from K;  Inspect sediment after 24 h. |
+| M | Refillable fountain pen branch |  No homemade blackberry-char-ethanol mix is verified pen-safe. |
+
+## Zero Circle quantitative deduction: wave slope
+
+For a 20 g batch, define `C = 100 × m_char / 20` (% by mass). For sequential modules `S_C(n) = C(n) − C(n−1)` (percentage points per module). This is a **formulation gradient**, not a physical wave. The earlier v1–v10 charcoal series is retained as historical test points, while v25 is the **full kitchen-process protocol** with controls and explicit safety gates.
+
+For darkness, `D = 1 − I/255` where `I` is the **measured** mean grayscale intensity of a dried mark on white paper, photographed under controlled lighting. `S_D = ΔD/ΔC` can be calculated **only with measured values**. For a separate line-continuity score `F` (0–1), `S_F = ΔF/ΔC` also needs observed data. **No performance measurements are supplied**, so no measured wave-slope or optimized formula is claimed.
+
+## Simulated color: illustrative estimate, not a measured prediction
+
+For a **possible dried charcoal-blackberry mark** on white paper, the calculator shows an **illustrative deep warm charcoal-purple** color sample (hex ` #111111`, RGB **41, 35, 42**). This is an artistic placeholder, **not a chemically simulated or validated result**; the real mark may be much lighter, brown, violet or uneven. The comparator for neutral black is `#111111` (RGB 17, 17, 17). The calculator shows the swatches visually rather than only listing numbers.
+
+## Material-specific notes
+
+- **Blackberry:** Contains natural pigments, sugars and acids. Purple/brown shift and microbial spoilage are possible.
+- **Water:** Distilled water is preferable for comparisons, but does not sterilize a fruit extract.
+- **Salt:** Optional separate comparison only; **exclude from the pen-fill candidate**.
+- **Ethanol:** Optional unheated comparison only. It is flammable; never use near a hot cast-iron skillet, microwave, active stove, or exposed electrical heating hardware. It does **not** reliably remove all dissolved sugar.
+- **Cast iron:** Separate nonfood char experiment; avoid sustained smoke and flames. Char yield and composition are unknown. Do not use hot-pan quenching.
+- **Microwave:** Water-based extract only; short intervals and temperature checks. **Never microwave ethanol or an ethanol-containing mixture.**
+- **Coffee maker/filter:** Heat clean water in maker; filter extracts outside the appliance. Paper filtration cannot guarantee fountain-pen-compatible particle size.
+- **PELTII:** Only as a properly insulated temperature-control accessory with an independently measured thermometer, thermal management and liquid/electrical isolation. The referenced GitHub hardware interface has **not been verified**; the calculator does not control it.
+- **Refillable fountain pen:**  Homemade char suspension may clog the feed and fruit residues can spoil or corrode components.
+
+## Recorded outcome sheet
+
+| Trial | Dry color observed | Mean grayscale I | Darkness D | Flow score F | Sediment 24 h | Fountain-pen safe? |
+|---|---|---:|---:|---:|---|---|
+| v25 blackberry-char dip pen | Not measured | | | | | Not established; do not fill |
+
+**Time planning:** 5+5+15+15+20+10+5+5+10 = **90 minutes** of listed fixed-duration stages A–E and H–K, if all optional branches are run sequentially; this excludes F/G/L/M, temperature ramp, evaporation, filtration variability, and the 24-hour settling observation. Many branches can run in parallel, so total elapsed time is not the sum.
+
+**Scale formula:** new amount = original amount × scale factor; percentages remain unchanged. For ethanol comparison, 10 g extract + 1 g ethanol is 90.91% extract / 9.09% ethanol by mass (assumes ethanol weighed, not measured by volume).
+
+## v27 conclusion
+
+The sole target hypothesis is **#111111 / RGB (17,17,17)** throughout v27. The v1–v10 charcoal concentrations, original blackberry extraction modules, metric/imperial scaling, timers and safety limits remain unchanged because color-target editing supplies no experimental basis to change ingredient quantities. The quantitative error model evaluates the fixed target, **not a proven black ink recipe**.
