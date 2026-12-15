@@ -1,5 +1,9 @@
 The license will be Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
+Here's a recommended pen.
+
+https://link.amazon/B0j4VHXQb
+
 # Zero Circle Math: Blackberry Modular Recipe Chart
 
 **Printable reference | Original scale: 1× | Metric and US customary units**
