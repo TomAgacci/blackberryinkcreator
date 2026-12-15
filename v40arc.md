@@ -2,6 +2,8 @@
 
 License Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
+Here's a recommended pen for v40
+
 **Everything from v35 is retained.** The design goal is refillable fountain-pen use, with compatibility still unproven. The new model takes two YES/NO inputs and generates an outcome document.
 
 | Input | Hypothetical value | Verified physical value |
