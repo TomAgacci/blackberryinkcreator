@@ -2,6 +2,10 @@
 
 License Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
+Here's a recommended pen for v18
+
+https://link.amazon/B0j4VHXQb
+
 **README v10 | Printable reference | Original scale: 1× | Metric and US customary units**
 
 ## Files and usage
